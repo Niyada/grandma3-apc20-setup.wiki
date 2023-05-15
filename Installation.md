@@ -122,3 +122,45 @@ Alternatively you can also hit `Edit` instead of `Import` and copy the content o
 To start the plugin, click on the pool item. To stop it, hit the `Off` key select it again.
 
 Test the LED feedback by assigning a sequence to a Fader Executor (`1.201` through `1.208`). The corresponding LED should light up.
+
+#### 3.4 Setting up the 'ExecButtons` View
+![Screenshot: GrandMA3 ExecButton View](https://raw.githubusercontent.com/Niyada/grandma3-apc20-setup/master/wiki/installation/gma3_exec-button-view.jpg)
+This view represents the button Grid of the APC20. If you have a look at the [Mapping Section](https://github.com/Niyada/grandma3-apc20-setup/wiki/Mapping) you will see that the mapping represents this view.
+
+To Build the View will need to add 3 `Playbacks` Pools stacked on top of each other. I used the following settings for each of these 3 Pools:
+##### Playbacks 1
+```
+Row 400   : enabled
+Row 300   : enabled
+Row 200   : disabled
+Row 100   : disabled
+Labels    : enabled
+Executors : disabled
+Page      : <Page 1>
+Wing ID   : Wing1
+#Sections : 2
+```
+##### Playbacks 2
+```
+Row 400   : enabled
+Row 300   : enabled
+Row 200   : disabled
+Row 100   : disabled
+Labels    : enabled
+Executors : disabled
+Page      : <Page 1>
+Wing ID   : Wing2
+#Sections : 2
+```
+##### Playbacks 3
+```
+Row 400   : enabled
+Row 300   : disabled
+Row 200   : disabled
+Row 100   : disabled
+Labels    : enabled
+Executors : disabled
+Page      : <Page 1>
+Wing ID   : Wing3
+#Sections : 2
+```
