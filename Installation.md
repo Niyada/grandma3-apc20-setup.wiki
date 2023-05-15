@@ -12,19 +12,19 @@ The offical download can be found [here](https://www.malighting.com/de/downloads
 
 Note: This setup was tested with version 1.9.2.2
 
-## Installing Chataigne
+### Installing Chataigne
 We will use the Chataigne software to map the APC's midi signals to OSC messages, which the onPC software can understand.
 A special thanks to Stefan Krumm, who made a tutorial series on how to use Chataigne. You can find his detailed guids on his [website](https://stkrumm.de/grandma3-tutorial/).
 
 The offical download can be found [here](https://benjamin.kuperberg.fr/chataigne/en#download).
 
-## Installing LoopMidi
+### Installing LoopMidi
 This software by Tobias Erichsen is used to create virtual midi ports.
 We need since both Chataigne and the GrandMA3 onPc software need simultanious access to the APC20's midi signals.
 
 The offical download can be found [here](https://www.tobias-erichsen.de/software/loopmidi.html).
 
-## APC20 Initialization Script
+### APC20 Initialization Script
 The APC20 needs to be initialized before we can send MIDI signals to control it's leds. 
 This can be done by starting Abelton Live. Since this takes quite some time and we don't want to install extra software we won't use, the users in [this forum](https://forum.dmxcontrol-projects.org/index.php?thread/4736-tool-initialisieren-des-akai-apc20-midi-controllers/) have developed a simple java script to help us out. I am using the version by user [tjk](https://forum.dmxcontrol-projects.org/core/index.php?user/1356-tjk/#wall).
 
@@ -38,6 +38,8 @@ After installing all needed software, we can now start configuring it.
 ### 1. LoopMidi
 Start the LoopMidi software and create a new port by clicking on the small `+` symbol in the bottomright corner. 
 After that we can close the window. LoopMidi will still be running in the background. You can access it again through your taskbar.
+
+![Screenshot: LoopMidi config](https://raw.githubusercontent.com/Niyada/grandma3-apc20-setup/master/wiki/installation/loopmidi-configuration.jpg)
 
 ### 2. Chataigne
 After starting and configuring LoopMidi, the second step is to start Chataigne. Here we choose witch control elements control witch features of the GrandMA3 onPc software.
@@ -73,6 +75,8 @@ Feel free to add more control surfaces or update the existing ones to match your
 In the `grandMA3` Module yo will set the `Local Port` under `OSC Input` to `8001`.
 Under `OSC Output` you will tick the `Local` checkbox and set the `Local Port` to `8000`.
 
+![Screenshot: Chataigne GrandMA3 Plugin configuration](https://raw.githubusercontent.com/Niyada/grandma3-apc20-setup/master/wiki/installation/chataigne_grandma3-module-settings.jpg)
+
 ### 3. Configuring GrandMA3 onPc
 
 #### 3.1. Configure OSC for Chataigne
@@ -96,11 +100,15 @@ To do this, go to `Menu > In & Out > OSC`. Click on `Insert new OSCData` data an
 - `Echo Input` : `Yes`
 - `Echo Output` : `Yes`
 
+![Screenshot: GrandMA3 OSC Settings](https://raw.githubusercontent.com/Niyada/grandma3-apc20-setup/master/wiki/installation/gma3_settings-in-out-osc.jpg)
+
 #### 3.2. Configure MIDI for LED Feedback
 To enable the LED feedback, we need to configure the APC20 as a MIDI Output device in the GrandMA3 onPc software.
 Go to `Menu > Settings > OnPc Settings`. Click on `Insert new MIDI Output` and set the following values:
 - `MIDI In Device` : `loopMIDI Port`
 - `MIDI Out Device` : `AKAI APC20`
+
+![Screenshot: GrandMA3 onPc Settings](https://raw.githubusercontent.com/Niyada/grandma3-apc20-setup/master/wiki/installation/gma3_settings-onpc-settings.jpg)
 
 #### 3.3. Importing the LED Feedback Plugin
 To enable the LED feedback, we need to import the provided plugin. You can find it in the `plugin` folder of this repository.
@@ -108,6 +116,8 @@ Put the folder named `apc20-led-feedback` in the `plugins` folder of your GrandM
 The Path should look something like this: `C:\ProgramData\MALighting Technology\gma3_1.9.2\shared\resouce\lib_plugins`.
 
 After that add a new plugin pool. Right click an empty slot to edit it. Click on `Insert new ComponentLua` and hit `Import`. You should see the copied `apc20-led-feedback` in the list. Select it and import it.
+
+Alternatively you can also hit `Edit` instead of `Import` and copy the content of the `apc20-led-feedback.lua` file into the editor.
 
 To start the plugin, click on the pool item. To stop it, hit the `Off` key select it again.
 
