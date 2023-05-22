@@ -25,12 +25,12 @@ We need since both Chataigne and the GrandMA3 onPc software need simultanious ac
 The offical download can be found [here](https://www.tobias-erichsen.de/software/loopmidi.html).
 
 ### APC20 Initialization Script
-The APC20 needs to be initialized before we can send MIDI signals to control it's leds. 
+The APC20 needs to be initialized before eache use in order to be able to send MIDI signals to control it's leds. 
 This can be done by starting Abelton Live. Since this takes quite some time and we don't want to install extra software we won't use, the users in [this forum](https://forum.dmxcontrol-projects.org/index.php?thread/4736-tool-initialisieren-des-akai-apc20-midi-controllers/) have developed a simple java script to help us out. I am using the version by user [tjk](https://forum.dmxcontrol-projects.org/core/index.php?user/1356-tjk/#wall).
 
 The link to the direct download can be found [here](https://forum.dmxcontrol-projects.org/core/index.php?attachment/2631-apcinit-zip/).
 
-Note: For this to work, you need to have Java installed on your system.
+Note: For this to work, you need to have Java installed on your system.  To perform the initialization, double click the `.jar` file to execute it.
 
 ## Setup
 After installing all needed software, we can now start configuring it.
@@ -44,7 +44,7 @@ After that we can close the window. LoopMidi will still be running in the backgr
 ### 2. Chataigne
 After starting and configuring LoopMidi, the second step is to start Chataigne. Here we choose witch control elements control witch features of the GrandMA3 onPc software.
 
-Note: The Mapping for the LED feedback must be done in the lua script. To perform the initialization, double click the `.jar` file to execute it.
+Note: The Mapping for the LED feedback must be done in the lua script
 
 For more information on this step I again refer to Stefan Krumm's [website](https://stkrumm.de/grandma3-tutorial/) and video tutorial series.
 
