@@ -72,7 +72,7 @@ Note that the provided Chataigne Project File currently only maps the following 
 Feel free to add more control surfaces or update the existing ones to match your desired layout.
 
 #### 2.4. Configuring the `grandMA3` Module
-In the `grandMA3` Module yo will set the `Local Port` under `OSC Input` to `8001`.
+In the `grandMA3` Module you will set the `Local Port` under `OSC Input` to `8001`.
 Under `OSC Output` you will tick the `Local` checkbox and set the `Local Port` to `8000`.
 
 ![Screenshot: Chataigne GrandMA3 Plugin configuration](https://raw.githubusercontent.com/Niyada/grandma3-apc20-setup/master/wiki/installation/chataigne_grandma3-module-settings.jpg)
@@ -80,10 +80,10 @@ Under `OSC Output` you will tick the `Local` checkbox and set the `Local Port` t
 ### 3. Configuring GrandMA3 onPc
 
 #### 3.1. Configure OSC for Chataigne
-After starting the GrandMA3 onPc software, we need to configure it to receive OSC messages from Chataigne.
+After starting the GrandMA3 onPc software, we need to configure it to receive OSC messages from Chataigne. To do this, go to `Menu > In & Out > OSC`.
 At the top set the `Preferred IP` to `127.0.0.1/8`, the `Interface` to `Loopback Pseudo-Interface 1 (127.0.0.1)` and enable both `Enable Input` and `Enable Output`.
 
-To do this, go to `Menu > In & Out > OSC`. Click on `Insert new OSCData` data and set the following values:
+Click on `Insert new OSCData` data and set the following values:
 - **`Destination IP` : `127.0.0.1`**
 - `Mode` : `UDP`
 - **`Port` : `8000`**
