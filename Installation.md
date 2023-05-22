@@ -81,6 +81,7 @@ Under `OSC Output` you will tick the `Local` checkbox and set the `Local Port` t
 
 #### 3.1. Configure OSC for Chataigne
 After starting the GrandMA3 onPc software, we need to configure it to receive OSC messages from Chataigne. To do this, go to `Menu > In & Out > OSC`.
+
 At the top set the `Preferred IP` to `127.0.0.1/8`, the `Interface` to `Loopback Pseudo-Interface 1 (127.0.0.1)` and enable both `Enable Input` and `Enable Output`.
 
 Click on `Insert new OSCData` data and set the following values:
@@ -104,7 +105,10 @@ Click on `Insert new OSCData` data and set the following values:
 
 #### 3.2. Configure MIDI for LED Feedback
 To enable the LED feedback, we need to configure the APC20 as a MIDI Output device in the GrandMA3 onPc software.
-Go to `Menu > Settings > OnPc Settings`. Click on `Insert new MIDI Output` and set the following values:
+Go to `Menu > Settings > OnPc Settings`.
+
+Disable the `MIDI via onPC command wing` button and setup the following:
+
 - `MIDI In Device` : `loopMIDI Port`
 - `MIDI Out Device` : `AKAI APC20`
 
