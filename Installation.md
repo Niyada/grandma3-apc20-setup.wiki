@@ -14,7 +14,7 @@ Note: This setup was tested with version 1.9.2.2
 
 ### Installing Chataigne
 We will use the Chataigne software to map the APC's midi signals to OSC messages, which the onPC software can understand.
-A special thanks to Stefan Krumm, who made a tutorial series on how to use Chataigne. You can find his detailed guids on his [website](https://stkrumm.de/grandma3-tutorial/).
+A special thanks to Stefan Krumm, who made a tutorial series on how to use Chataigne. You can find his detailed guides on his [website](https://stkrumm.de/grandma3-tutorial/).
 
 The offical download can be found [here](https://benjamin.kuperberg.fr/chataigne/en#download).
 
@@ -44,12 +44,14 @@ After that we can close the window. LoopMidi will still be running in the backgr
 ### 2. Chataigne
 After starting and configuring LoopMidi, the second step is to start Chataigne. Here we choose witch control elements control witch features of the GrandMA3 onPc software.
 
-Note: The Mapping for the LED feedback must be done in the lua script
+> **Note:** The Mapping for the LED feedback must be done in the lua script
 
 For more information on this step I again refer to Stefan Krumm's [website](https://stkrumm.de/grandma3-tutorial/) and video tutorial series.
 
 #### 2.1. Installing the GrandMA3 Community Module
 Go to `File > Community Modules Manager`. A new window will open (in the `Inspector` tab). Search for `grandMA3`, expand it and click on `Install`.
+
+> **Note:** Here you can also update the module to it's latest version.
 
 #### 2.2. Importing the Chataigne Project
 
